@@ -72,8 +72,8 @@ const rules: FormRules = {
     },
     {
       type: 'string',
-      pattern: /^.{8,16}$/,
-      message: t('username length cannot be less than 8 characters and greater than 16 characters'),
+      pattern: /^.{1,16}$/,
+      message: t('username length cannot be less than 1 characters and greater than 16 characters'),
     },
   ],
   secretKey: [
@@ -84,8 +84,8 @@ const rules: FormRules = {
     // length>=8    // length<=40
     {
       type: 'string',
-      pattern: /^.{8,16}$/,
-      message: t('password length cannot be less than 8 characters and greater than 16 characters'),
+      pattern: /^.{8,40}$/,
+      message: t('password length cannot be less than 8 characters and greater than 40 characters'),
     },
   ],
 };
